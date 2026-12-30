@@ -89,6 +89,12 @@ export default function Login() {
             >
               Entrar
             </button>
+
+            {window.location.hostname.endsWith('github.io') && (
+              <p className="text-center text-sm text-gray-500 dark:text-gray-400">
+                Demonstração: admin@jurisflow.com, senha admin
+              </p>
+            )}
           </form>
         </div>
       </div>

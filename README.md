@@ -6,6 +6,10 @@ Sistema web para escritórios de advocacia: processos, clientes, prazos, audiên
 
 **[Ver demonstração](https://devpedrocrisostomo.github.io/jurisflow/)**. Sem a API no ar, o frontend usa dados fictícios salvos no navegador.
 
+Para entrar na demonstração, use `admin@jurisflow.com` com a senha `admin`.
+
+![Painel do JurisFlow com processos, prazos, honorários e atividades recentes](docs/painel.png)
+
 ## Funcionalidades
 
 - Cadastro de clientes e processos.

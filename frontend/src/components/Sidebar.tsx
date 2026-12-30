@@ -10,13 +10,13 @@ const navItems = [
   { to: '/clientes', icon: Users, label: 'Clientes' },
   { to: '/processos', icon: Briefcase, label: 'Processos' },
   { to: '/prazos', icon: Clock, label: 'Prazos' },
-  { to: '/audiencias', icon: Calendar, label: 'Audiencias' },
+  { to: '/audiencias', icon: Calendar, label: 'Audiências' },
   { to: '/documentos', icon: FileText, label: 'Documentos' },
   { to: '/financeiro', icon: DollarSign, label: 'Financeiro' },
   { to: '/crm', icon: TrendingUp, label: 'CRM / Leads' },
-  { to: '/relatorios', icon: BarChart2, label: 'Relatorios' },
+  { to: '/relatorios', icon: BarChart2, label: 'Relatórios' },
   { to: '/equipe', icon: UserCheck, label: 'Equipe' },
-  { to: '/configuracoes', icon: Settings, label: 'Configuracoes' },
+  { to: '/configuracoes', icon: Settings, label: 'Configurações' },
 ];
 
 const mobileNavItems = [
@@ -71,7 +71,7 @@ export default function Sidebar() {
         </div>
         <div>
           <h1 className="text-lg font-bold leading-none text-white">JurisFlow</h1>
-          <p className="mt-0.5 text-xs text-gray-400">Sistema Juridico</p>
+          <p className="mt-0.5 text-xs text-gray-400">Sistema Jurídico</p>
         </div>
       </div>
 
@@ -102,7 +102,7 @@ export default function Sidebar() {
             </span>
           </div>
           <div className="min-w-0 flex-1">
-            <p className="truncate text-sm font-medium text-white">{user.name || 'Usuario'}</p>
+            <p className="truncate text-sm font-medium text-white">{user.name || 'Usuário'}</p>
             <p className="truncate text-xs text-gray-400">{user.role || 'ADMIN'}</p>
           </div>
           <Bell className="h-4 w-4 cursor-pointer text-gray-400 transition-colors hover:text-white" />
